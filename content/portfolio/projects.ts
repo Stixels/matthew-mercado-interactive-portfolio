@@ -51,11 +51,12 @@ export const portfolioProjects: PortfolioProject[] = [
       "LLM evaluation",
       "Arduino SDK",
     ],
+    screenshotRatio: 2,
     screenshots: [
-      "/screenshots/escape-director-home-2026.webp",
-      "/screenshots/escape-director-story-clues.webp",
-      "/screenshots/escape-director-story-escape.webp",
-      "/screenshots/escape-director-all-rooms.webp",
+      "/screenshots/escape-director-homepage.webp",
+      "/screenshots/escape-director-clue-sent.webp",
+      "/screenshots/escape-director-escaped.webp",
+      "/screenshots/escape-director-room-cards.webp",
       "/screenshots/escape-director-analytics.webp",
     ],
     screenshotDetails: [
@@ -527,8 +528,9 @@ export const portfolioProjects: PortfolioProject[] = [
       "multi-tenant SaaS",
       "SvelteKit Convex",
     ],
+    screenshotRatio: 1.89,
     screenshots: [
-      "/screenshots/waiver-director-home.png",
+      "/screenshots/waiver-director-homepage.webp",
       "/screenshots/waiver-director-ai-audit.png",
       "/screenshots/waiver-director-authoring.png",
       "/screenshots/waiver-director-integrations.png",

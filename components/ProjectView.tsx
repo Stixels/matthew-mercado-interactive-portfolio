@@ -138,7 +138,7 @@ export default function ProjectView({ projectId }: { projectId: string }) {
         <section className="block block-alt" aria-labelledby="case-feeds">
           <div className="mm-frame">
             <h2 id="case-feeds">{headings.footageTitle ?? "Footage"}</h2>
-            <FeedBank feeds={feeds} />
+            <FeedBank feeds={feeds} ratio={project.screenshotRatio} />
           </div>
         </section>
       )}

@@ -6,12 +6,28 @@ import { useState } from "react";
 export type Feed = { src: string; label: string; description: string };
 
 /** Screenshots as a bank of camera feeds, one on the main monitor. */
-export default function FeedBank({ feeds }: { feeds: Feed[] }) {
+export default function FeedBank({
+  feeds,
+  ratio = 1.6,
+}: {
+  feeds: Feed[];
+  /** Width over height of the screenshots. */
+  ratio?: number;
+}) {
   const [current, setCurrent] = useState(0);
   const feed = feeds[current];
+  const inRow = feeds.length > 3;
 
   return (
-    <div className={`feeds ${feeds.length > 3 ? "feeds-row" : ""}`}>
+    <div
+      className={`feeds ${inRow ? "feeds-row" : ""}`}
+      style={
+        {
+          "--feed-ratio": ratio,
+          "--feeds": feeds.length,
+        } as React.CSSProperties
+      }
+    >
       <div className="monitor">
         <div className="monitor-screen feeds-main">
           <Image
@@ -19,7 +35,7 @@ export default function FeedBank({ feeds }: { feeds: Feed[] }) {
             src={feed.src}
             alt={feed.label}
             fill
-            sizes="(max-width: 900px) 94vw, 72vw"
+            sizes={`(max-width: 900px) 94vw, ${inRow ? 94 : 70}vw`}
           />
         </div>
         <p className="monitor-label" aria-hidden="true">
@@ -42,7 +58,7 @@ export default function FeedBank({ feeds }: { feeds: Feed[] }) {
               src={src}
               alt=""
               fill
-              sizes="(max-width: 900px) 30vw, 18vw"
+              sizes="(max-width: 900px) 30vw, 24vw"
             />
           </button>
         ))}

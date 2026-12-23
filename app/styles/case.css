@@ -318,12 +318,13 @@
 }
 
 .feeds-main {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: var(--feed-ratio);
 }
 
-.feeds-main img,
-.feeds-list img {
-  object-position: top;
+/* Screenshots are shown whole, never cropped to the frame. */
+.feeds .feeds-main img,
+.feeds .feeds-list img {
+  object-fit: contain;
 }
 
 .feeds-list {
@@ -332,20 +333,20 @@
 }
 
 .feeds-row .feeds-list {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--feeds), minmax(0, 1fr));
 }
 
 .feeds-list button {
   position: relative;
   overflow: hidden;
+  box-sizing: content-box;
   border: 2px solid var(--mm-line);
-  aspect-ratio: 16 / 10;
+  aspect-ratio: var(--feed-ratio);
   background: #000;
   cursor: pointer;
 }
 
 .feeds-list img {
-  object-fit: cover;
   opacity: 0.55;
   transition: opacity 180ms ease;
 }

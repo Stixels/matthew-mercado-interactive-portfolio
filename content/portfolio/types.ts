@@ -3,7 +3,7 @@ export type ProjectId =
   | "ai-agent-platform"
   | "waiver-director"
   | "wicket"
-  | "yomibench"
+  | "hustlebot"
   | "web-design"
   | "hardware"
   | "portfolio";

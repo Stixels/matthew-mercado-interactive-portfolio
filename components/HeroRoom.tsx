@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { motion } from "motion/react";
 import { ArrowDown, ArrowUpRight, FileText } from "lucide-react";
 import { RESUME_URL } from "@/lib/site";
 
@@ -56,6 +56,24 @@ const clues = [
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
+const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
+
+function subscribeToReducedMotion(onChange: () => void) {
+  const query = window.matchMedia(REDUCED_MOTION);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
+
+// The server can't know this setting, so hydration starts from "false" to
+// match its HTML, and React switches to the real value straight after.
+function useReducedMotionAfterHydration() {
+  return useSyncExternalStore(
+    subscribeToReducedMotion,
+    () => window.matchMedia(REDUCED_MOTION).matches,
+    () => false,
+  );
+}
+
 function ScrambledWord({ enabled }: { enabled: boolean }) {
   const [text, setText] = useState<string>(ROTATING_WORDS[0]);
 
@@ -109,7 +127,7 @@ export default function HeroRoom() {
   const fieldRef = useRef<HTMLDivElement>(null);
   const clueRefs = useRef<(HTMLDivElement | null)[]>([]);
   const found = useRef<Set<string>>(new Set());
-  const reducedMotion = useReducedMotion() ?? false;
+  const reducedMotion = useReducedMotionAfterHydration();
   const [foundIds, setFoundIds] = useState<string[]>([]);
   const [hasMoved, setHasMoved] = useState(false);
   const cleared = foundIds.length === clues.length;

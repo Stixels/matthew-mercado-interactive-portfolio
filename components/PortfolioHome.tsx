@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, MotionConfig, useReducedMotion } from "motion/react";
 import { ArrowUpRight, FileText, Mail } from "lucide-react";
 import { getProjectById } from "@/content/portfolio";
 import HeroRoom from "@/components/HeroRoom";
@@ -11,7 +11,7 @@ import { RESUME_URL } from "@/lib/site";
 const caseIds = [
   "escape-director",
   "wicket",
-  "yomibench",
+  "hustlebot",
   "ai-agent-platform",
   "waiver-director",
   "web-design",
@@ -63,14 +63,14 @@ const facts = [
 
 const experience = [
   {
-    period: "Apr 2026 — Now",
+    period: "Feb 2026 — Now",
     role: "AI Agents Software Engineer",
     company: "U.S. Department of Defense",
     summary:
       "Built 3 of the 4 production MCP servers for an enterprise LLM platform, own code review across its 15 agent-tooling repositories, and shipped an air-gapped desktop IDE for AI coding agents.",
   },
   {
-    period: "Jan 2025 — Apr 2026",
+    period: "Jan 2025 — Feb 2026",
     role: "Technical Lead",
     company: "U.S. Department of Defense",
     summary:
@@ -161,7 +161,9 @@ export default function PortfolioHome() {
 
   return (
     <main className="mm-home">
-      <HeroRoom />
+      <MotionConfig reducedMotion="user">
+        <HeroRoom />
+      </MotionConfig>
 
       <div className="mm-ticker" aria-hidden="true">
         <div className="mm-ticker-track">

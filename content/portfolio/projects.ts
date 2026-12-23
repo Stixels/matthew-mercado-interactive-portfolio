@@ -233,7 +233,7 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "HustleBot",
     seoTitle: "HustleBot",
     seoDescription:
-      "Case study for HustleBot, a Your Only Move Is HUSTLE practice bot that got too strong to release: 2.42 million self-play games, game-theory search, a bit-exact Rust simulator, and YomiBench, the open arena where other people's bots compete.",
+      "Case study for HustleBot, a Your Only Move Is HUSTLE bot that shipped privately to competitive players and is too strong for a public release: 2.42 million self-play games, game-theory search, a bit-exact Rust simulator, and YomiBench, the open arena where other people's bots compete.",
     hubSubtitle: "SELF-PLAY ML & RUST SIM",
     status: "ACTIVE",
     role: "Creator",
@@ -248,7 +248,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "GitHub Pages",
     ],
     overview:
-      "HustleBot started as a practice opponent people could install for the fighting game Your Only Move Is HUSTLE. It kept improving by playing itself, and it ended up too strong to release. After 2.42 million self-play games across 32 generations, it beats top 1% human players. I built it with the developer's permission.",
+      "HustleBot started as a practice opponent people could install for the fighting game Your Only Move Is HUSTLE. It kept improving by playing itself, 2.42 million games so far, and it became too strong for a public release. I shipped it privately, as a mod for a community of competitive players. It commits to each move without seeing yours. It can lose, but it has beaten top 1% human players. I built it with the developer's permission.",
     headings: {
       brief: "How it started",
       build: "Inside the system",
@@ -260,7 +260,7 @@ export const portfolioProjects: PortfolioProject[] = [
       stack: "Built with",
     },
     challenge:
-      "I set out to make a practice opponent people could install. In this game both players lock in a move without seeing the other's, so the best play is usually a mix of moves, and the bot had to learn that mix. The real game is slow to simulate, and one PC plays tens to low hundreds of games an hour, so I rewrote the simulation in Rust. The bot kept improving by playing itself, until it was too strong to release.",
+      "I set out to make a practice opponent people could install. In this game both players lock in a move without seeing the other's, so the best play is usually a mix of moves, and the bot had to learn that mix. The real game is slow to simulate, and one PC plays tens to low hundreds of games an hour, so I rewrote the simulation in Rust. The bot kept improving by playing itself, until it was too strong for a public release.",
     metrics: [
       {
         value: "1,800×",
@@ -283,7 +283,7 @@ export const portfolioProjects: PortfolioProject[] = [
     outcomes: [
       "1,800× Rust simulator",
       "2.42M self-play games",
-      "Too strong to release",
+      "Too strong for public release",
     ],
     features: [
       {
@@ -419,9 +419,9 @@ export const portfolioProjects: PortfolioProject[] = [
           "Every challenger plays the current best from both sides of the same starting positions, under rules set before the first game. Ratings come from a Bradley–Terry fit over those matches and are shown with 95% intervals.",
       },
       {
-        title: "Too strong to release",
+        title: "Shipped, but not to everyone",
         content:
-          "The plan was a practice opponent. The bot that came out of training beats top 1% human players, so I'm not releasing it. YomiBench, the arena, is open. Anyone can submit a value net, and every bot gets the same search budget.",
+          "The mod shipped privately to a community of competitive players. It hasn't been released to the general public, and I still hope that will be allowed one day. It plays fair: it locks in its move without seeing yours, and it can lose. YomiBench, the arena, is open to everyone. Anyone can submit a value net, and every bot gets the same search budget.",
       },
     ],
   },

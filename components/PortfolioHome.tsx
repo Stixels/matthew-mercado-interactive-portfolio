@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, MotionConfig, useReducedMotion } from "motion/react";
 import { ArrowUpRight, FileText, Mail } from "lucide-react";
 import { getProjectById } from "@/content/portfolio";
 import HeroRoom from "@/components/HeroRoom";
@@ -161,7 +161,9 @@ export default function PortfolioHome() {
 
   return (
     <main className="mm-home">
-      <HeroRoom />
+      <MotionConfig reducedMotion="user">
+        <HeroRoom />
+      </MotionConfig>
 
       <div className="mm-ticker" aria-hidden="true">
         <div className="mm-ticker-track">

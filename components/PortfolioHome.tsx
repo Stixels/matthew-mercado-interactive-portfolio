@@ -63,14 +63,14 @@ const facts = [
 
 const experience = [
   {
-    period: "Apr 2026 — Now",
+    period: "Feb 2026 — Now",
     role: "AI Agents Software Engineer",
     company: "U.S. Department of Defense",
     summary:
       "Built 3 of the 4 production MCP servers for an enterprise LLM platform, own code review across its 15 agent-tooling repositories, and shipped an air-gapped desktop IDE for AI coding agents.",
   },
   {
-    period: "Jan 2025 — Apr 2026",
+    period: "Jan 2025 — Feb 2026",
     role: "Technical Lead",
     company: "U.S. Department of Defense",
     summary:

@@ -233,7 +233,7 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "HustleBot",
     seoTitle: "HustleBot",
     seoDescription:
-      "Case study for HustleBot, an AI opponent for Your Only Move Is HUSTLE that learned from 2.42 million self-play games, with game-theory search, a bit-exact Rust simulator, and YomiBench, the open arena where other people's bots compete.",
+      "Case study for HustleBot, a Your Only Move Is HUSTLE practice bot that got too strong to release: 2.42 million self-play games, game-theory search, a bit-exact Rust simulator, and YomiBench, the open arena where other people's bots compete.",
     hubSubtitle: "SELF-PLAY ML & RUST SIM",
     status: "ACTIVE",
     role: "Creator",
@@ -248,17 +248,19 @@ export const portfolioProjects: PortfolioProject[] = [
       "GitHub Pages",
     ],
     overview:
-      "An AI opponent for the fighting game Your Only Move Is HUSTLE, built with the developer's permission. It solves each simultaneous turn as a payoff table and has learned from 2.42 million games against itself. It trains in a bit-exact Rust rewrite of the game's simulation. A singleplayer mod is coming soon. Other people's bots compete in YomiBench, its open arena.",
+      "HustleBot started as a practice opponent people could install for the fighting game Your Only Move Is HUSTLE. It kept improving by playing itself, and it ended up too strong to release. After 2.42 million self-play games across 32 generations, it beats top 1% human players. I built it with the developer's permission.",
     headings: {
-      brief: "Why build it",
+      brief: "How it started",
       build: "Inside the system",
       buildTitle: "From game-theory search to a bit-exact Rust engine.",
-      footage: "The site",
+      films: "The film",
+      filmsTitle: "Learning to hustle.",
+      footage: "The record",
       footageTitle: "Every generation, on the record.",
       stack: "Built with",
     },
     challenge:
-      "In Your Only Move Is HUSTLE both players lock in a move without seeing the other's. Every turn is a guessing game, and the best play is usually a mix of moves, not one fixed choice. That makes it a good test for game-theory search plus learning. The catch was speed. The real game is slow to simulate, and one PC plays tens to low hundreds of games an hour, so I rewrote the simulation in Rust.",
+      "I set out to make a practice opponent people could install. In this game both players lock in a move without seeing the other's, so the best play is usually a mix of moves, and the bot had to learn that mix. The real game is slow to simulate, and one PC plays tens to low hundreds of games an hour, so I rewrote the simulation in Rust. The bot kept improving by playing itself, until it was too strong to release.",
     metrics: [
       {
         value: "1,800×",
@@ -281,7 +283,7 @@ export const portfolioProjects: PortfolioProject[] = [
     outcomes: [
       "1,800× Rust simulator",
       "2.42M self-play games",
-      "Mod coming soon",
+      "Too strong to release",
     ],
     features: [
       {
@@ -354,38 +356,40 @@ export const portfolioProjects: PortfolioProject[] = [
     liveUrl: "https://stixels.github.io/yomibench/",
     links: [
       {
-        label: "Watch the trailer",
-        url: "https://www.youtube.com/watch?v=WVXwtfoqPZ0",
-      },
-      {
-        label: "Preview the mod (coming soon)",
-        url: "https://stixels.github.io/yomibench/play/",
-      },
-      {
         label: "View the code on GitHub",
         url: "https://github.com/Stixels/yomibench",
       },
     ],
     screenshots: [
-      "/screenshots/hustlebot-home.webp",
-      "/screenshots/hustlebot-training.webp",
-      "/screenshots/hustlebot-arena.webp",
+      "/screenshots/hustlebot-gen-32.webp",
+      "/screenshots/hustlebot-climb.webp",
+      "/screenshots/hustlebot-standings.webp",
     ],
     screenshotDetails: [
       {
-        label: "HustleBot's home page",
+        label: "Generation 32",
         description:
-          "The trailer, plus fights from the latest model, g32, replayed in the real game.",
+          "A frame from the film. Generation 32 plays Robot against generation 31's Cowboy.",
       },
       {
         label: "The climb",
         description:
-          "The training page: every champion's rating from g1 to g32, with a 95% interval.",
+          "The site's training page: every champion's rating from g1 to g32, with a 95% interval.",
       },
       {
         label: "The YomiBench Arena",
         description:
           "Other people's bots ranked against HustleBot. Every bot gets the same search budget.",
+      },
+    ],
+    films: [
+      {
+        title: "Learning to Hustle",
+        description:
+          "HustleBot from generation 1 to generation 32. On the way up, each generation fights the first one. Then generation 32 takes on rivals up to generation 31.",
+        src: "/films/hustlebot-learning-to-hustle.mp4",
+        poster: "/films/hustlebot-learning-to-hustle.jpg",
+        duration: "1:44",
       },
     ],
     sections: [
@@ -415,9 +419,9 @@ export const portfolioProjects: PortfolioProject[] = [
           "Every challenger plays the current best from both sides of the same starting positions, under rules set before the first game. Ratings come from a Bradley–Terry fit over those matches and are shown with 95% intervals.",
       },
       {
-        title: "A mod, and an open arena",
+        title: "Too strong to release",
         content:
-          "A singleplayer mod is coming soon to Steam Workshop and mod.io. It runs offline and stays out of online matches. The YomiBench Arena is open now. Anyone can submit a value net, and every bot gets the same search budget.",
+          "The plan was a practice opponent. The bot that came out of training beats top 1% human players, so I'm not releasing it. YomiBench, the arena, is open. Anyone can submit a value net, and every bot gets the same search budget.",
       },
     ],
   },

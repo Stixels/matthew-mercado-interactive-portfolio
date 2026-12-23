@@ -1,6 +1,6 @@
 # Matthew Mercado — Interactive Portfolio
 
-An interactive software engineering portfolio. It opens on a "game master camera feed" hero where visitors sweep a UV light across an escape-room floor plan to uncover real project results, then hands off to case files, about, experience, and contact sections in matching light and dark themes.
+A software engineering portfolio that opens on a 3D escape room, seen through its security cameras. Each object in the room is a project, and using it the way it's meant to be used opens one of four locks on the exit. Below the room, a plain list, about, experience and contact sections cover the same ground without playing.
 
 ## Local development
 
@@ -13,8 +13,8 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Scripts
 
-| Command         | Description           |
-| --------------- | --------------------- |
+| Command      | Description           |
+| ------------ | --------------------- |
 | `pnpm dev`   | Development server    |
 | `pnpm build` | Production build      |
 | `pnpm start` | Run production build  |
@@ -23,8 +23,17 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Stack
 
-Next.js, React, Motion, Tailwind CSS.
+Next.js, React, TypeScript, Three.js, Tailwind CSS.
 
-The hero's flashlight writes its position to CSS custom properties and reveals the hidden layer with a radial mask, so it needs no canvas or 3D library. Themes are CSS tokens on `:root`, following the system setting until a visitor picks one with the nav toggle.
+## The room
 
-Case study content lives in `content/portfolio/projects.ts`; each entry's brief, metrics, and build decisions drive its page under `/projects/[id]`.
+The scene lives in `lib/room`, one module per object, and is built in code with no 3D model files. `engine.ts` connects the objects, cameras, flashlight and puzzle, and reports to React through a single `onChange` callback. `components/room` renders the text and controls beside the picture.
+
+- It loads after the page text. Without WebGL, a still of the room stays in its place.
+- It lowers its own detail on slow machines, stops drawing off screen, and holds still for reduced motion.
+- The light theme is the room with its lights on.
+- `/?cam=arcade` (or `clock`, `kiosk`, `waiver`, `cabinet`, `door`) opens on that camera. Case files use this to link back.
+
+`lib/room/hustlebot.ts` holds the arcade game's logic. It commits to a move before the visitor chooses.
+
+Case study content lives in `content/portfolio/projects.ts`, each project's place in the room in `content/portfolio/room.ts`, and work history in `content/work-history.ts`.

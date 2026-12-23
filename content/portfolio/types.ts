@@ -92,6 +92,8 @@ export type PortfolioProject = {
   sections?: ProjectSection[];
   seoKeywords?: string[];
   screenshots?: string[];
+  /** Width over height of the screenshots, so the monitor fits them. Default 1.6. */
+  screenshotRatio?: number;
   screenshotDetails?: ScreenshotDetail[];
   films?: ProjectFilm[];
 };

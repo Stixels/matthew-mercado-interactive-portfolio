@@ -9,7 +9,6 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: false,
   },
   output: "standalone",
-  transpilePackages: ["motion"],
   // Retired pages: send any old links to their homepage equivalents.
   async redirects() {
     return [

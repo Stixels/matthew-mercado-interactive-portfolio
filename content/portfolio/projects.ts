@@ -10,7 +10,7 @@ export const portfolioProjects: PortfolioProject[] = [
     hubSubtitle: "SAAS PLATFORM",
     status: "ACTIVE",
     role: "Founder & Lead Software Engineer",
-    timeline: "2023 – Present",
+    timeline: "2023 to now",
     stack: [
       "TanStack Start",
       "React",
@@ -51,11 +51,12 @@ export const portfolioProjects: PortfolioProject[] = [
       "LLM evaluation",
       "Arduino SDK",
     ],
+    screenshotRatio: 2,
     screenshots: [
-      "/screenshots/escape-director-home-2026.webp",
-      "/screenshots/escape-director-story-clues.webp",
-      "/screenshots/escape-director-story-escape.webp",
-      "/screenshots/escape-director-all-rooms.webp",
+      "/screenshots/escape-director-homepage.webp",
+      "/screenshots/escape-director-clue-sent.webp",
+      "/screenshots/escape-director-escaped.webp",
+      "/screenshots/escape-director-room-cards.webp",
       "/screenshots/escape-director-analytics.webp",
     ],
     screenshotDetails: [
@@ -108,7 +109,7 @@ export const portfolioProjects: PortfolioProject[] = [
       {
         title: "A launch told in sixty minutes",
         content:
-          "I rebuilt the public site around one game: scroll and the room clock runs from the door closing to the record on the lobby wall. I also built the launch film below in Remotion, animated in code and edited to the beat of the music. The short silent loops on the homepage come from the same footage.",
+          "I rebuilt the public site around one game: scroll and the room clock runs from the door closing to the record on the lobby wall. I also built the launch film above in Remotion, animated in code and edited to the beat of the music. The short silent loops on the homepage come from the same footage.",
       },
     ],
     films: [
@@ -131,7 +132,7 @@ export const portfolioProjects: PortfolioProject[] = [
     hubSubtitle: "AI SUPPORT AGENT",
     status: "ACTIVE",
     role: "Creator & Lead Software Engineer",
-    timeline: "2026 – Present",
+    timeline: "2026 to now",
     stack: [
       "TypeScript",
       "Node.js",
@@ -237,7 +238,7 @@ export const portfolioProjects: PortfolioProject[] = [
     hubSubtitle: "SELF-PLAY ML & RUST SIM",
     status: "ACTIVE",
     role: "Creator",
-    timeline: "2026 – Present",
+    timeline: "2026 to now",
     stack: [
       "Rust",
       "Python",
@@ -428,14 +429,14 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: "ai-agent-platform",
     title: "Enterprise AI Agent Tooling",
-    hubTitle: "AI Agent Tooling",
+    hubTitle: "AI agent tooling",
     seoTitle: "Enterprise AI Agent Tooling",
     seoDescription:
       "Case study for Matthew Mercado's AI agent work at the U.S. Department of Defense: production MCP servers for an agency-wide LLM platform, a research agent, an air-gapped IDE for AI coding agents, and agentic-engineering training.",
     hubSubtitle: "APPLIED AI",
     status: "ACTIVE",
     role: "AI Agents Software Engineer",
-    timeline: "2026 – Present",
+    timeline: "2026 to now",
     stack: [
       "Python",
       "FastMCP",
@@ -497,7 +498,7 @@ export const portfolioProjects: PortfolioProject[] = [
     hubSubtitle: "SAAS PLATFORM",
     status: "ACTIVE",
     role: "Founder & Lead Software Engineer",
-    timeline: "2026 – Present",
+    timeline: "2026 to now",
     stack: ["SvelteKit", "TypeScript", "Convex", "Clerk", "Stripe", "Resend"],
     overview:
       "A guest CRM that starts with the waiver. Experience businesses collect a signature from every participant before they arrive, not just the person who booked, and turn those signers into relationships they can follow up with. It's open source under the MIT license.",
@@ -527,8 +528,9 @@ export const portfolioProjects: PortfolioProject[] = [
       "multi-tenant SaaS",
       "SvelteKit Convex",
     ],
+    screenshotRatio: 1.89,
     screenshots: [
-      "/screenshots/waiver-director-home.png",
+      "/screenshots/waiver-director-homepage.webp",
       "/screenshots/waiver-director-ai-audit.png",
       "/screenshots/waiver-director-authoring.png",
       "/screenshots/waiver-director-integrations.png",
@@ -585,14 +587,14 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: "web-design",
     title: "Web Design & Engineering",
-    hubTitle: "Web Design",
+    hubTitle: "Websites for venues",
     seoTitle: "Web Design & Engineering",
     seoDescription:
       "Web design case study: a Next.js rebuild of Escape This Frederick that took Lighthouse from 52 to 97 and doubled conversion, and a Figma-to-Webflow site that put Level Up VR at the top of local search.",
     hubSubtitle: "WEB DESIGN",
     status: "DEPLOYED",
     role: "Designer & Web Engineer",
-    timeline: "2017 – 2024",
+    timeline: "2017 to 2024",
     stack: [
       "Next.js",
       "React",
@@ -625,7 +627,11 @@ export const portfolioProjects: PortfolioProject[] = [
         rows: [
           { measure: "Lighthouse performance", before: "52", after: "97" },
           { measure: "Visitors who book", before: "2.5%", after: "5%" },
-          { measure: "Bounce rate", before: "—", after: "35% lower" },
+          {
+            measure: "Bounce rate",
+            before: "Where it started",
+            after: "35% lower",
+          },
           {
             measure: "Guests on the marketing list",
             before: "Booker only",
@@ -724,14 +730,14 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: "hardware",
     title: "Hardware & Puzzle Engineering",
-    hubTitle: "Hardware Systems",
+    hubTitle: "Escape room hardware",
     seoTitle: "Hardware and Puzzle Engineering",
     seoDescription:
       "Case study for Matthew Mercado's escape room puzzle engineering: Arduino, PLC, and Raspberry Pi systems, puzzles that reset themselves, and an open-source device SDK that connects props to live games.",
     hubSubtitle: "PHYSICAL SYSTEMS",
     status: "RESTRICTED",
     role: "Puzzle Engineer & Hardware Developer",
-    timeline: "2017 – Present",
+    timeline: "2017 to now",
     stack: [
       "Arduino",
       "C++",
@@ -821,17 +827,17 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: "portfolio",
     title: "Interactive Portfolio",
-    hubTitle: "Portfolio Experience",
+    hubTitle: "This website",
     seoTitle: "Interactive Portfolio Experience",
     seoDescription:
-      "Case study for this interactive portfolio: an escape-room camera-feed hero with a UV flashlight that reveals real project results, light and dark themes, and practical case-study storytelling.",
+      "Case study for this portfolio: a 3D escape room built in code with Three.js, seen through security cameras, where each project is an object that opens one lock on the exit.",
     hubSubtitle: "CREATIVE DEVELOPMENT",
     status: "EXPERIMENTAL",
     role: "Full-Stack Engineer & Designer",
-    timeline: "2026 – Present",
-    stack: ["Next.js 16", "React 19", "TypeScript", "Motion", "CSS masks"],
+    timeline: "2026 to now",
+    stack: ["Next.js 16", "React 19", "TypeScript", "Three.js", "WebGL"],
     overview:
-      "The site you're on. It opens on a game master's camera feed of an escape room, hands you a UV flashlight to find the proof written on the wall, then gets out of the way so the work is easy to read.",
+      "The site you're on. It opens on an escape room seen through its security cameras. Every object in it is one of my projects, and using each one the way it's meant to be used opens a lock on the exit. Below the room, a plain list gets you to the work without playing.",
     headings: {
       brief: "Why a room",
       build: "Behind the wall",
@@ -842,28 +848,28 @@ export const portfolioProjects: PortfolioProject[] = [
     features: [
       {
         kind: "flow",
-        label: "One frame of light",
-        title: "How the flashlight works.",
+        label: "The escape",
+        title: "Four locks, four products.",
         steps: [
           {
-            name: "Pointer",
+            name: "Sign",
             detail:
-              "A pointer move, or an animation frame of the automatic sweep on touch screens.",
+              "Waiver Director's clipboard takes a real signature, then locks the version you signed.",
           },
           {
-            name: "CSS variables",
+            name: "Wind",
             detail:
-              "The position is written straight to custom properties, skipping React entirely.",
+              "Escape Director runs the room's screen. Switch it to the grandfather clock and bring on midnight.",
           },
           {
-            name: "Mask",
+            name: "Report",
             detail:
-              "A radial mask-image reveals the UV ink layer under the light.",
+              "Wait your turn at Wicket's kiosk, report the stuck door, and everyone in line hears back.",
           },
           {
-            name: "Discovery",
+            name: "Win",
             detail:
-              "A distance check marks a clue as found, the only moment React re-renders.",
+              "HustleBot locks in its move before you pick yours. Beat it, or find its power cord.",
           },
         ],
       },
@@ -871,22 +877,29 @@ export const portfolioProjects: PortfolioProject[] = [
     challenge:
       "A portfolio has a few seconds to make an impression, but it still has to answer the boring questions quickly. I wanted an opening people remember that never stands between a recruiter and the facts.",
     metrics: [
-      { value: "6", label: "Results hidden on the wall" },
-      { value: "0", label: "React re-renders while the light moves" },
-      { value: "2", label: "Themes, following your system setting" },
+      { value: "4", label: "Locks, each opened by using a project" },
+      {
+        value: "0",
+        label: "3D model files, because the room is built in code",
+      },
+      { value: "2", label: "Themes, which are the room's light switch" },
     ],
-    seoKeywords: ["interactive portfolio", "creative development", "CSS mask"],
-    mediaNote: "You're looking at it.",
+    seoKeywords: ["interactive portfolio", "creative development", "Three.js"],
     sections: [
       {
-        title: "A room you can search",
+        title: "Everything is built in code",
         content:
-          "The hero borrows from the escape rooms behind much of my work: a CAM 01 feed and a floor plan with six real results written in UV ink. Find them all and the room clears. Every result is also listed for screen readers and in the case files, so nobody has to play to learn what I built.",
+          "Walls, cabinet, kiosk and customers are simple shapes with textures drawn on a canvas as the page loads. The flashlight is a real light that casts shadows, and the handwriting on the walls uses a small shader so it only shows inside the beam.",
       },
       {
-        title: "Practical by default",
+        title: "A fair fight",
         content:
-          "Next.js 16 statically generates every page. Design tokens drive matching light and dark themes with no flash on load, and with reduced motion turned on, the lights simply stay on.",
+          "The arcade cabinet plays a three-move version of HustleBot. It commits to a move before you choose, using only the rounds you've already played, so it reads habits well and can still be beaten.",
+      },
+      {
+        title: "The page works without it",
+        content:
+          "The text arrives first and the room loads after it. If a browser can't draw it, a still takes its place. The room lowers its own detail on slower machines, stops drawing when it's off screen, holds still for people who ask for reduced motion, and can be played with buttons alone.",
       },
     ],
   },

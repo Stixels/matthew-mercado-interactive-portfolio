@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import HomeGate from "@/components/HomeGate";
+import PortfolioHome from "@/components/PortfolioHome";
 import { buildMetadata } from "@/config/site";
 
 export const metadata: Metadata = buildMetadata({
@@ -15,5 +15,5 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function Home() {
-  return <HomeGate />;
+  return <PortfolioHome />;
 }

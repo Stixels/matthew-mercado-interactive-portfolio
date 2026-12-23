@@ -127,7 +127,7 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "Wicket",
     seoTitle: "Wicket",
     seoDescription:
-      "Case study for Wicket, a drop-in AI help and feedback chat: one script tag, answers from a product's docs and the user's own data, Discord as the team inbox, and bug reports that close the loop with everyone who sent them.",
+      "Case study for Wicket, a drop-in AI help and feedback chat: one script tag, answers from a product's docs and the user's own data, Discord as the team inbox, an MCP server for coding tools, and a message to everyone who reported a bug once it's fixed.",
     hubSubtitle: "AI SUPPORT AGENT",
     status: "ACTIVE",
     role: "Creator & Lead Software Engineer",
@@ -140,38 +140,38 @@ export const portfolioProjects: PortfolioProject[] = [
       "Drizzle ORM",
       "Vercel AI SDK",
       "Claude",
+      "MCP",
       "discord.js",
       "React",
       "Railway",
     ],
     overview:
-      "A help and feedback chat that drops into any web app with one script tag. An AI assistant answers from the product's docs, and every conversation lands in the team's Discord, where a reply goes straight back to the person in the app. It's free and open source under the MIT license.",
+      "A help and feedback chat that drops into any web app with one script tag. An AI assistant answers from the product's docs, and every conversation lands in the team's Discord, where a reply goes straight back to the person in the app. Escape Director runs its support on it. It's free and open source under the MIT license.",
     headings: {
       brief: "Why build it",
       build: "How it works",
       buildTitle: "One message in, the right answer out.",
-      films: "Launch trailer",
-      filmsTitle: "One report, start to finish.",
       footage: "The site",
-      footageTitle: "Close every loop.",
+      footageTitle: "Everyone in line hears back.",
       stack: "Built with",
     },
     challenge:
       "Support for a small software company usually means a help desk priced per seat, a chatbot that can't see the product, and bug reports that disappear once someone replies. I wanted customers to get an answer in seconds from our own docs, reach a person in one tap, and hear back when the thing they reported is fixed, all from tools the team already has open.",
     metrics: [
       { value: "1", label: "Script tag to add it to an app" },
-      { value: "27", label: "Real-world questions in its model test set" },
-      { value: "24 KB", label: "Widget size, gzipped" },
+      { value: "49", label: "Questions in its model test set" },
+      { value: "26 KB", label: "Widget size, gzipped" },
     ],
-    outcomes: ["One script tag", "Open source"],
+    outcomes: ["Used by Escape Director", "One script tag", "Open source"],
     seoKeywords: [
       "AI support agent",
       "customer support chat",
       "Discord bot",
+      "MCP server",
       "LLM tool calling",
       "LLM evaluation",
     ],
-    liveUrl: "https://wicket-production-6296.up.railway.app/",
+    liveUrl: "https://wicketchat.com",
     links: [
       {
         label: "View the code on GitHub",
@@ -179,34 +179,25 @@ export const portfolioProjects: PortfolioProject[] = [
       },
     ],
     screenshots: [
-      "/screenshots/wicket-site-hero.webp",
-      "/screenshots/wicket-site-demo.webp",
-      "/screenshots/wicket-site-hear-back.webp",
+      "/screenshots/wicket-kiosk-next.webp",
+      "/screenshots/wicket-kiosk-reply.webp",
+      "/screenshots/wicket-kiosk-fixed.webp",
     ],
     screenshotDetails: [
       {
-        label: "The support chat that closes the loop",
-        description: "The marketing site I built for Wicket.",
+        label: "Next, please",
+        description:
+          "The Wicket site I built. Each press serves the next person in line, and the sign says what happened to their message.",
       },
       {
-        label: "Logs the bug",
+        label: "The team replies from Discord",
         description:
-          "A scripted demo on the site: the assistant files the bug with the page, version and console error, then tells the reporter when the fix ships.",
+          "An interactive demo on the site, after the reply is sent. The customer's chat is on the left and the team's Discord post is on the right.",
       },
       {
-        label: "Nobody's report disappears",
+        label: "Fix it once, tell everyone",
         description:
-          "Repeat reports join the ticket that already exists, and everyone who reported it hears back.",
-      },
-    ],
-    films: [
-      {
-        title: "The launch trailer",
-        description:
-          "One bug report, told in type: answered from the docs, filed, counted, shipped, and sent back to everyone who reported it.",
-        src: "/films/wicket-launch-trailer.mp4",
-        poster: "/films/wicket-launch-trailer.jpg",
-        duration: "1:06",
+          "Four people reported the same bug on one ticket. Marking it fixed tells all four.",
       },
     ],
     sections: [
@@ -228,16 +219,21 @@ export const portfolioProjects: PortfolioProject[] = [
       {
         title: "Cheap and safe to run",
         content:
-          "It's one Node process with SQLite. The widget renders in a shadow DOM so it can't break the host app, identity comes from short-lived signed tokens, and every person has a monthly AI budget. Models are compared with an eval harness I wrote that scores replies without an AI judge.",
+          "It's one Node process with SQLite. The widget renders in a shadow DOM so it can't break the host app, identity comes from short-lived signed tokens, and each person can have a monthly AI budget. Models are compared with an eval harness I wrote that scores replies without an AI judge.",
+      },
+      {
+        title: "Works from coding tools",
+        content:
+          "Wicket is also an MCP server. People can search the docs, report a bug, and check on it from Claude Code, Claude Desktop or Cursor. It uses the same docs index and tracker as the chat.",
       },
     ],
   },
   {
-    id: "yomibench",
-    title: "YomiBench",
-    seoTitle: "YomiBench",
+    id: "hustlebot",
+    title: "HustleBot",
+    seoTitle: "HustleBot",
     seoDescription:
-      "Case study for YomiBench, an open-source bot arena, self-play RL harness, and bit-exact Rust simulator for Your Only Move Is HUSTLE: HustleBot solves simultaneous turns with game theory, trains across 812,000+ self-play games, and runs live inside the game.",
+      "Case study for HustleBot, an AI opponent for Your Only Move Is HUSTLE that learned from 2.42 million self-play games, with game-theory search, a bit-exact Rust simulator, and YomiBench, the open arena where other people's bots compete.",
     hubSubtitle: "SELF-PLAY ML & RUST SIM",
     status: "ACTIVE",
     role: "Creator",
@@ -252,7 +248,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "GitHub Pages",
     ],
     overview:
-      "An open-source bot arena, self-play training harness, and in-game AI mod for the fighting game Your Only Move Is HUSTLE, built with the developer's permission. HustleBot previews every pair of moves, solves each simultaneous turn as a payoff table, and learns from 812,000+ self-play games powered by a bit-exact Rust rewrite of the game's simulation. Anyone can play the trained bot straight from the game's own menu.",
+      "An AI opponent for the fighting game Your Only Move Is HUSTLE, built with the developer's permission. It solves each simultaneous turn as a payoff table and has learned from 2.42 million games against itself. It trains in a bit-exact Rust rewrite of the game's simulation. A singleplayer mod is coming soon. Other people's bots compete in YomiBench, its open arena.",
     headings: {
       brief: "Why build it",
       build: "Inside the system",
@@ -262,29 +258,30 @@ export const portfolioProjects: PortfolioProject[] = [
       stack: "Built with",
     },
     challenge:
-      "In Your Only Move Is HUSTLE both players lock in a move without seeing the other's, so every turn is a guessing game and optimal play is a mix, not a single move. That makes it an ideal testbed for game-theory search plus learning—the AlphaZero recipe—with strict, pre-registered promotion tests. The catch was speed: previewing turns through headless Godot took ~12.5 ms each (~3 hours for 100 games), making large-scale self-play impractical until I rewrote the simulation core in deterministic, bit-exact Rust.",
+      "In Your Only Move Is HUSTLE both players lock in a move without seeing the other's. Every turn is a guessing game, and the best play is usually a mix of moves, not one fixed choice. That makes it a good test for game-theory search plus learning. The catch was speed. The real game is slow to simulate, and one PC plays tens to low hundreds of games an hour, so I rewrote the simulation in Rust.",
     metrics: [
       {
         value: "1,800×",
-        label: "Peak Rust preview speedup over Godot (240×+ single-thread)",
+        label:
+          "Peak Rust simulation speedup over headless Godot (240×+ on one thread)",
       },
       {
         value: "12.45M",
         label: "Simulation ticks verified bit-exact against the real game",
       },
       {
-        value: "812,000+",
-        label: "Self-play games generated across 20 generations",
+        value: "2.42M",
+        label: "Self-play games across 32 generations",
       },
       {
-        value: "432 KB",
-        label: "Trained value net running live in-game on CPU",
+        value: "1.9B+",
+        label: "Simulated previews an hour across four machines",
       },
     ],
     outcomes: [
       "1,800× Rust simulator",
-      "812k+ self-play games",
-      "Playable in-game",
+      "2.42M self-play games",
+      "Mod coming soon",
     ],
     features: [
       {
@@ -295,7 +292,7 @@ export const portfolioProjects: PortfolioProject[] = [
           {
             name: "Preview",
             detail:
-              "For each pair of candidate moves, the simulator plays the turn out in parallel and returns the resulting game state.",
+              "For each pair of candidate moves, the simulator plays the turn out and returns the resulting position.",
           },
           {
             name: "Solve",
@@ -305,17 +302,17 @@ export const portfolioProjects: PortfolioProject[] = [
           {
             name: "Self-play",
             detail:
-              "A 4-machine fleet plays the current best against itself, recording every position, candidate set and solved strategy.",
+              "Four machines play the current best against itself, recording every position, candidate set and solved strategy.",
           },
           {
             name: "Learn",
             detail:
-              "A compact PyTorch value net trains on 17.5M+ positions to predict who wins from a state, checked on a held-out slice.",
+              "A small PyTorch value net trains on those records to predict who wins from a position, checked on a held-out slice of games.",
           },
           {
             name: "Gate",
             detail:
-              "The new net plays the current best in seat-swapped pairs with a pre-registered, staged test. Only a clear win promotes it.",
+              "The new net plays the current best from both sides of the same starting positions. It has to win to be promoted.",
           },
         ],
       },
@@ -324,32 +321,28 @@ export const portfolioProjects: PortfolioProject[] = [
         label: "The engine rewrite",
         title: "Why self-play needed a native simulator.",
         intro:
-          "Headless Godot proved the loop worked, but IPC and scene-copy overhead capped throughput. Hand-porting the simulation to Rust (kept private with the developer's permission) unlocked 50,000+ games a day on home hardware while staying bit-exact with the real game.",
+          "Headless copies of the real game proved the loop worked, but they were too slow for self-play at scale. I rewrote the simulation in Rust with the developer's permission. That code stays private.",
         rows: [
           {
-            measure: "12-tick state preview",
-            before: "12.5 ms in headless Godot",
-            after: "7–53 µs in Rust",
+            measure: "Simulation speed, one thread",
+            before: "1× in headless Godot",
+            after: "240×+ in Rust",
           },
           {
-            measure: "100 full value-net games",
-            before: "~3 hours on one Godot server",
-            after: "~2.7 min on 4-node fleet",
+            measure: "Simulation speed, peak",
+            before: "1× in headless Godot",
+            after: "Up to 1,800× in Rust",
           },
           {
-            measure: "Preview-vs-step fidelity",
-            before: "~99.0% (Godot copy drift)",
-            after: "100% bit-exact",
-          },
-          {
-            measure: "Live fleet throughput",
-            before: "Serial single-engine search",
-            after: "1.47B previews / hr",
+            measure: "Self-play games an hour",
+            before: "Tens to low hundreds on one PC",
+            after: "3,000+ across four machines",
           },
         ],
       },
     ],
     seoKeywords: [
+      "YomiBench",
       "self-play reinforcement learning",
       "Rust game simulator",
       "game theory",
@@ -361,66 +354,70 @@ export const portfolioProjects: PortfolioProject[] = [
     liveUrl: "https://stixels.github.io/yomibench/",
     links: [
       {
+        label: "Watch the trailer",
+        url: "https://www.youtube.com/watch?v=WVXwtfoqPZ0",
+      },
+      {
+        label: "Preview the mod (coming soon)",
+        url: "https://stixels.github.io/yomibench/play/",
+      },
+      {
         label: "View the code on GitHub",
         url: "https://github.com/Stixels/yomibench",
       },
-      {
-        label: "Play against HustleBot",
-        url: "https://stixels.github.io/yomibench/play/",
-      },
     ],
     screenshots: [
-      "/screenshots/yomibench-arena.webp",
-      "/screenshots/yomibench-lab.webp",
-      "/screenshots/yomibench-generation.webp",
+      "/screenshots/hustlebot-home.webp",
+      "/screenshots/hustlebot-training.webp",
+      "/screenshots/hustlebot-arena.webp",
     ],
     screenshotDetails: [
       {
-        label: "The Arena",
+        label: "HustleBot's home page",
         description:
-          "The current best HustleBot, with a showcase match against the generation before it, replayed in the real game.",
+          "The trailer, plus fights from the latest model, g32, replayed in the real game.",
       },
       {
-        label: "The Lab",
+        label: "The climb",
         description:
-          "HustleBot's training story, generation by generation. The page rebuilds itself on every promotion.",
+          "The training page: every champion's rating from g1 to g32, with a 95% interval.",
       },
       {
-        label: "A generation's record",
+        label: "The YomiBench Arena",
         description:
-          "Each generation gets its own page: rating with a confidence interval, its promotion test, and its standout games from that test.",
+          "Other people's bots ranked against HustleBot. Every bot gets the same search budget.",
       },
     ],
     sections: [
       {
         title: "The real game as an engine",
         content:
-          "An open-source GDScript mod turns headless copies of the player's own Steam install into engine servers speaking a JSON-lines protocol with batched previews and rollouts. Nothing from the game lives in the public repo, and a toy engine lets anyone run the harness without it.",
+          "An open-source GDScript mod turns headless copies of the player's own Steam install into engine servers that speak a JSON-lines protocol. Nothing from the game lives in the public repo, and a toy engine lets anyone run the harness without it.",
       },
       {
         title: "Search plus learning",
         content:
-          "Each turn's moves have continuous aims and timings, so the bot builds a finite candidate set from the game's action panel, previews the pairs, and solves the payoff table with regret matching and a double oracle. A Rust build of the solver's inner loop is 30–130× faster with bit-identical answers.",
+          "Moves have continuous aims and timings, so the bot builds a finite list of candidates from the game's action panel. It previews the pairs and solves the payoff table with regret matching and a double oracle. A Rust build of the solver's inner loop is 30–130× faster on small tables, with bit-identical answers.",
       },
       {
         title: "A bit-exact Rust simulator",
         content:
-          "To scale self-play, I hand-ported the simulation into ~43,000 lines of deterministic Rust (private, with the developer's permission) with PyO3/NumPy batch bindings and fused Rust neural-net inference. It reproduces fixed-point math, RNG, and engine quirks with zero divergences across 12.45M ticks, 1.04M turns, and 5,427 matches across all five characters, while cutting heap allocations by 88.6%.",
+          "To scale self-play, I rewrote the simulation in about 43,000 lines of deterministic Rust, with PyO3 and NumPy bindings. It matched the real game bit for bit across 12.45M ticks.",
       },
       {
-        title: "Fleet-scale self-play on home hardware",
+        title: "Self-play on four machines",
         content:
-          "Four heterogeneous consumer machines (desktops, Mac, mini-PC) run parallel batch workers sustaining ~2,180 full games/hour and ~1.47B simulated previews/hour (~407k/sec). Each GPU training run fits a compact value net on 17.5M+ positions across 20 generations and 812,000+ self-play games.",
+          "Four different machines run self-play in parallel, at 3,000+ games and 1.9B+ simulated previews an hour. The latest model, g32, trained on a window of 120,000 games out of the 2.42 million played so far.",
       },
       {
         title: "Honest promotion",
         content:
-          "Every generation must beat the current best in a staged, seat-swapped test with 95% confidence intervals and a per-matchup floor, decided by rules fixed before the first game. Public ratings come from a Bradley–Terry fit over every published result.",
+          "Every challenger plays the current best from both sides of the same starting positions, under rules set before the first game. Ratings come from a Bradley–Terry fit over those matches and are shown with 95% intervals.",
       },
       {
-        title: "Play it, or beat it",
+        title: "A mod, and an open arena",
         content:
-          "Trained models export to a ~432 KB CPU-runnable checkpoint and drop straight into the real game via a Windows mod that adds Multiplayer (vs bot) while refusing online lobbies. The Arena also accepts outside submissions under one fixed thinking budget, so ratings measure the bot rather than the hardware.",
+          "A singleplayer mod is coming soon to Steam Workshop and mod.io. It runs offline and stays out of online matches. The YomiBench Arena is open now. Anyone can submit a value net, and every bot gets the same search budget.",
       },
     ],
   },

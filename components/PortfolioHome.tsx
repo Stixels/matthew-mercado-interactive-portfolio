@@ -11,7 +11,7 @@ import { RESUME_URL } from "@/lib/site";
 const caseIds = [
   "escape-director",
   "wicket",
-  "yomibench",
+  "hustlebot",
   "ai-agent-platform",
   "waiver-director",
   "web-design",

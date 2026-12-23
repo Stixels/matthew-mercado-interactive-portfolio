@@ -20,6 +20,11 @@ const nextConfig: NextConfig = {
         destination: "/projects/web-design",
         permanent: true,
       },
+      {
+        source: "/projects/yomibench",
+        destination: "/projects/hustlebot",
+        permanent: true,
+      },
       { source: "/puzzles/:id*", destination: "/", permanent: true },
     ];
   },

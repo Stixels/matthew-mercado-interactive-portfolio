@@ -33,7 +33,7 @@ export function FilmVideo({ src, poster, label }: FilmVideoProps) {
   return (
     <video
       ref={ref}
-      className="mm-cs-film-video"
+      className="case-film"
       src={src}
       poster={poster}
       aria-label={label}

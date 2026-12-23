@@ -1,0 +1,420 @@
+/* Shared by the homepage and the case files: section blocks and monitors. */
+
+.home,
+.case {
+  background: var(--mm-bg);
+  color: var(--mm-ink);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.block {
+  padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+}
+
+.block-alt {
+  background: var(--mm-bg-2);
+}
+
+.block h2 {
+  font-size: clamp(2.4rem, 4.9vw, 4.6rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+.block-lead {
+  max-width: 40em;
+  margin-top: 1.1rem;
+  color: var(--mm-muted);
+  font-size: 1.25rem;
+}
+
+.monitor {
+  padding: 0.9rem 0.9rem 0;
+  border: 1px solid var(--mm-line);
+  background: #000;
+  color: #eef1ec;
+}
+
+.monitor-screen {
+  position: relative;
+  overflow: hidden;
+}
+
+.monitor-screen::after {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.16) 0 1px,
+    transparent 1px 3px
+  );
+  content: "";
+}
+
+.monitor-screen img {
+  object-fit: cover;
+}
+
+.monitor-label {
+  display: flex;
+  min-height: 3.1rem;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+.monitor-label::before {
+  width: 0.56rem;
+  height: 0.56rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--mm-accent);
+  content: "";
+}
+
+.monitor-label span {
+  margin-left: auto;
+  color: #a3a8a5;
+}
+
+/* Every case file -------------------------------------------------------- */
+
+.index {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: start;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  margin-top: 3.2rem;
+}
+
+.index ul {
+  border-top: 1px solid var(--mm-line);
+}
+
+.index a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.2rem 1.75rem;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--mm-line);
+  color: inherit;
+  text-decoration: none;
+  transition: padding 180ms ease;
+}
+
+.index a:hover,
+.index a:focus-visible {
+  padding-left: 1.1rem;
+  box-shadow: inset 5px 0 var(--mm-accent);
+}
+
+.index strong {
+  font-size: clamp(1.55rem, 2.3vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.index a > span {
+  grid-column: 1;
+  color: var(--mm-muted);
+}
+
+.index em {
+  grid-row: 1 / 3;
+  grid-column: 2;
+  align-self: center;
+  font-style: normal;
+  font-weight: 600;
+  text-align: right;
+}
+
+.index-monitor {
+  position: sticky;
+  top: 7rem;
+}
+
+.index-monitor .monitor-screen {
+  aspect-ratio: 4 / 3;
+}
+
+.index-monitor img {
+  object-position: 72% 40%;
+}
+
+/* About ------------------------------------------------------------------ */
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.25rem);
+}
+
+.about figure {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.about figure img {
+  object-fit: cover;
+}
+
+.about figcaption {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 0.9rem;
+  padding: 0.45rem 0.65rem;
+  background: var(--mm-accent);
+  color: #171a1c;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.about p {
+  max-width: 33em;
+  margin-top: 1.5rem;
+  color: var(--mm-muted);
+  font-size: 1.3rem;
+}
+
+.about-toolkit {
+  margin-top: 2.4rem;
+  border-top: 1px solid var(--mm-line);
+}
+
+.about-toolkit div {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--mm-line);
+}
+
+.about-toolkit dt {
+  font-weight: 650;
+}
+
+.about-toolkit dd {
+  color: var(--mm-muted);
+}
+
+/* Experience as a recording ---------------------------------------------- */
+
+.tape {
+  margin-top: 3rem;
+  padding: 1.6rem 1.75rem 1.4rem;
+  border: 1px solid var(--mm-line);
+  background: var(--mm-bg-2);
+  user-select: none;
+}
+
+.tape-now {
+  display: flex;
+  min-height: 3.6rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1.25rem;
+}
+
+.tape-now b {
+  min-width: 9.5em;
+  font-family: var(--font-mono);
+  font-size: 1.7rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.tape-now span {
+  color: var(--mm-muted);
+}
+
+.tape-tracks {
+  position: relative;
+  margin-top: 1.1rem;
+}
+
+.tape-tracks:focus-within {
+  outline: 3px solid var(--mm-accent);
+  outline-offset: 4px;
+}
+
+.tape-years {
+  position: relative;
+  height: 1.75rem;
+  color: var(--mm-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.tape-years span {
+  position: absolute;
+  height: 100%;
+  padding-left: 0.45rem;
+  border-left: 1px solid var(--mm-line-strong);
+}
+
+.tape-track {
+  position: relative;
+  height: 2.6rem;
+  margin-top: 0.3rem;
+  background: var(--mm-grid);
+}
+
+.tape-track span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+  padding: 0 0.7rem;
+  border-left: 3px solid var(--mm-muted);
+  background: color-mix(in srgb, var(--mm-ink) 18%, var(--mm-bg-2));
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 2.6rem;
+  white-space: nowrap;
+  transition:
+    background 180ms ease,
+    color 180ms ease;
+}
+
+.tape-track span.is-on {
+  border-color: #171a1c;
+  background: var(--mm-accent);
+  color: #171a1c;
+}
+
+.tape-head {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--mm-ink);
+  pointer-events: none;
+}
+
+.tape-head::before {
+  position: absolute;
+  top: 0;
+  left: -7px;
+  border: 8px solid transparent;
+  border-top: 11px solid var(--mm-ink);
+  border-bottom: 0;
+  content: "";
+}
+
+.tape-tracks input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: ew-resize;
+  opacity: 0;
+  touch-action: pan-y;
+}
+
+.tape-log li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 13rem 19rem minmax(0, 1fr);
+  gap: 2.25rem;
+  padding: 1.25rem 0 1.25rem 1.25rem;
+  border-bottom: 1px solid var(--mm-line);
+}
+
+.tape-log li.is-on::before {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 0;
+  width: 4px;
+  background: var(--mm-accent);
+  content: "";
+}
+
+.tape-period {
+  color: var(--mm-muted);
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  line-height: 1.75rem;
+}
+
+.tape-log strong {
+  display: block;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.tape-log div span,
+.tape-log p {
+  color: var(--mm-muted);
+}
+
+@media (max-width: 900px) {
+  .index,
+  .about,
+  .tape-log li {
+    display: block;
+  }
+
+  .index {
+    margin-top: 2rem;
+  }
+
+  .index-monitor {
+    display: none;
+  }
+
+  .index a {
+    display: block;
+  }
+
+  .index strong,
+  .index a > span,
+  .index em {
+    display: block;
+  }
+
+  .index em {
+    margin-top: 0.4rem;
+    color: var(--mm-accent-text);
+    text-align: left;
+  }
+
+  .about figure {
+    margin-bottom: 2.2rem;
+  }
+
+  .about-toolkit div {
+    display: block;
+  }
+
+  .tape {
+    padding: 1.1rem 0.9rem;
+  }
+
+  .tape-now b {
+    font-size: 1.4rem;
+  }
+
+  .tape-track span {
+    padding: 0;
+    font-size: 0;
+  }
+
+  .tape-years span:nth-child(odd) {
+    font-size: 0;
+  }
+
+  .tape-log p {
+    margin-top: 0.5rem;
+  }
+}

@@ -1,27 +1,12 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Caveat, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import "./styles/home.css";
+import "./styles/room.css";
+import "./styles/case.css";
+import { bricolage, caveat, ibmPlexMono } from "./fonts";
 import { getBaseUrl, siteConfig } from "@/config/site";
 import NavBar from "@/components/NavBar";
 import SectionLinks from "@/components/SectionLinks";
-
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-rajdhani",
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-ibm-mono",
-});
-
-const caveat = Caveat({
-  subsets: ["latin"],
-  weight: ["500", "700"],
-  variable: "--font-hand",
-});
 
 const baseUrl = getBaseUrl();
 
